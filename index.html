@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile Card Grid</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.5;
+    }
+
+    header, footer {
+      text-align: center;
+      padding: 1rem;
+      background: #222;
+      color: #fff;
+    }
+
+    main {
+      padding: 2rem;
+    }
+
+    /* Grid Layout */
+    .grid {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    /* Profile Card */
+    article {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      overflow: hidden;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    article:hover {
+      transform: translateY(-5px) scale(1.02);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    figure {
+      margin-bottom: 1rem;
+    }
+
+    figure img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #0077cc;
+    }
+
+    h2 {
+      margin-bottom: 0.3rem;
+      font-size: 1.2rem;
+      color: #0077cc;
+    }
+
+    p {
+      margin-bottom: 0.4rem;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Our Student Profiles</h1>
+  </header>
+
+  <main>
+    <section class="grid">
+      <!-- Card 1 -->
+      <article>
+        <figure>
+          <img src="images/student1.jpg" alt="Student 1 photo">
+          <figcaption>Vekotora Ngeama</figcaption>
+        </figure>
+        <h2>Computer Science</h2>
+        <p>Fun fact: Loves solving puzzles.</p>
+      </article>
+
+      <!-- Card 2 -->
+      <article>
+        <figure>
+          <img src="images/student2.jpg" alt="Student 2 photo">
+          <figcaption>Poppie Tjiramba</figcaption>
+        </figure>
+        <h2>Information Technology</h2>
+        <p>Fun fact: Plays the guitar.</p>
+      </article>
+
+      <!-- Card 3 -->
+      <article>
+        <figure>
+          <img src="images/student3.jpg" alt="Student 3 photo">
+          <figcaption>Nia Roberts</figcaption>
+        </figure>
+        <h2>Web Development</h2>
+        <p>Fun fact: Coffee enthusiast.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>WAD621S – Responsive Profile Card Grid Lab</p>
+  </footer>
+</body>
+</html>
+
